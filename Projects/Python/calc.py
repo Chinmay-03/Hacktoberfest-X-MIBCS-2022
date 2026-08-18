@@ -13,6 +13,8 @@ LABEL_COLOR = "#25265E"
 
 
 class Calculator:
+    """Graphical calculator window built with tkinter."""
+
     def __init__(self):
         self.window = tk.Tk()
         self.window.geometry("375x667")
